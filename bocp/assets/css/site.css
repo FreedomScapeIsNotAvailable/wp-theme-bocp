@@ -604,13 +604,25 @@ h2 + .wp-block-columns,
 .faq-a > * + * { margin-top: var(--space-3); }
 .faq-a ul, .faq-a ol { margin-bottom: 0; padding-left: 1.3em; }
 .faq-a a { text-decoration: underline; }
+/* Core "details" block: the answer blocks are direct children of the item, with no .faq-a wrapper. */
+.faq-item > :not(summary):not(.faq-a) {
+  margin: 0 0 var(--space-3); padding: 0 var(--space-5);
+  font-size: 15px; line-height: 1.6; color: var(--text-body);
+}
+.faq-item > :not(summary):not(.faq-a):last-child { margin-bottom: 0; padding-bottom: var(--space-5); }
+.faq-item > ul:not(.faq-a), .faq-item > ol:not(.faq-a) { padding-left: calc(var(--space-5) + 1.3em); }
+.faq-item > :not(summary):not(.faq-a) a { text-decoration: underline; }
+.faq-item + .faq-item { margin-top: var(--space-3); }
+.faq > .faq-item + .faq-item { margin-top: 0; }
 .section-dark .faq-item { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.14); box-shadow: none; }
 .section-dark .faq-item[open] { border-color: rgba(255,255,255,0.28); }
 .section-dark .faq-item > summary { color: #fff; }
 .section-dark .faq-item > summary::after { border-color: #fff; }
 .section-dark .faq-item > summary:hover { color: rgba(255,255,255,0.8); }
-.section-dark .faq-a { color: rgba(255,255,255,0.72); }
-.section-dark .faq-a a { color: #fff; }
+.section-dark .faq-a,
+.section-dark .faq-item > :not(summary):not(.faq-a) { color: rgba(255,255,255,0.72); }
+.section-dark .faq-a a,
+.section-dark .faq-item > :not(summary):not(.faq-a) a { color: #fff; }
 
 /* ---- In-page anchor bar ----
    nav.anchor-nav > a[href="#id"]: same pill look as .tag. One scrollable

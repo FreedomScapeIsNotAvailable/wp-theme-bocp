@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.16
+- FAQ built from core "details" blocks (class `faq-item`, answer blocks directly inside the item, no `faq-a` wrapper): the answer now has the same side and bottom padding, text size and colour as the old `faq-a` answer, and items that are not inside a `faq` group keep a gap between them.
+
 ## 1.2.15
 - Microsoft UET consent mode: after a click on the CookieAdmin banner, the consent update now waits for the consent cookie to change (checked every 250 ms, up to 10 s). CookieAdmin Pro writes the cookie only after its AJAX save returns, so the single check at 300 ms in 1.2.14 ran too early and the update was never sent.
 

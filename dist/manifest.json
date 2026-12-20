@@ -1,11 +1,11 @@
 {
   "name": "BOCP",
   "slug": "bocp",
-  "version": "1.2.15",
-  "package": "https://raw.githubusercontent.com/FreedomScapeIsNotAvailable/wp-theme-bocp/main/dist/bocp-1.2.15.zip",
+  "version": "1.2.16",
+  "package": "https://raw.githubusercontent.com/FreedomScapeIsNotAvailable/wp-theme-bocp/main/dist/bocp-1.2.16.zip",
   "requires": "6.0",
   "requires_php": "7.4",
   "tested": "6.7",
-  "sha256": "8ebdbaa9a1e626ee2384278e74fe9a6d3ddd50286b9c0075734b73801fd4a323",
-  "changelog": "<h4>1.2.15</h4><ul><li>Microsoft UET consent mode: after a click on the CookieAdmin banner, the consent update now waits for the consent cookie to change (checked every 250 ms, up to 10 s). CookieAdmin Pro writes the cookie only after its AJAX save returns, so the single check at 300 ms in 1.2.14 ran too early and the update was never sent.</li></ul>"
+  "sha256": "cde273679ec99db62cdbef9a3f611efbd99ffa594c1db070294b6f4e89f4dc91",
+  "changelog": "<h4>1.2.16</h4><ul><li>FAQ built from core \"details\" blocks (class `faq-item`, answer blocks directly inside the item, no `faq-a` wrapper): the answer now has the same side and bottom padding, text size and colour as the old `faq-a` answer, and items that are not inside a `faq` group keep a gap between them.</li></ul>"
 }
